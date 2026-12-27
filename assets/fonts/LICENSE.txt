@@ -1,0 +1,4 @@
+Newsreader (c) The Newsreader Project Authors
+Hanken Grotesk (c) The Hanken Grotesk Project Authors
+Both fonts are licensed under the SIL Open Font License 1.1.
+Source: https://fonts.google.com (latin subset, woff2).
